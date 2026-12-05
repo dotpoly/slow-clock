@@ -25,4 +25,4 @@ The host setup and immediate-publish procedure are in [deploy/deployment.md](dep
 - `stories/` — the longer narrative and technical source notes behind each adventure.
 - `favicon.svg`, `robots.txt`, and `llms.txt` — site identity and crawler context.
 
-There is no build step, package manager, container, or remote font dependency.
+There is no build step, package manager, container, or remote font dependency. That is all.
