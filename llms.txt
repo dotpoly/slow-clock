@@ -1,0 +1,17 @@
+# Slow Clock
+
+> Slow Clock is a compendium of forest-creature adventures about patient, practical computing: clear setup, honest debugging, low-power habits, repairable tools, and long-term reliability.
+
+## Main page
+
+- [Slow Clock](./): A one-page index of the current four adventures and their practical trail markers.
+
+## Source stories
+
+- [Adventure field notes](stories/adventure-field-notes.md): Canonical synopsis of the current adventures and their technical focus.
+
+## Project principles
+
+- Stories make practical learning less forbidding without obscuring the technical facts.
+- Characters model care, repeatability, and cooperative problem-solving.
+- The site is static, self-contained, and suitable for a local Tailscale-hosted deployment.
