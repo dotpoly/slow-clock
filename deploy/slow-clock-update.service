@@ -1,0 +1,9 @@
+[Unit]
+Description=Publish Slow Clock from GitHub main
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=slow-clock-deploy
+StateDirectory=slow-clock
+ExecStart=/usr/local/lib/slow-clock/update-site.py

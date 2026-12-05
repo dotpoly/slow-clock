@@ -18,3 +18,4 @@
 
 - Keep the site buildless and self-contained: no required external fonts, build service, or runtime.
 - Run `git diff --check` and verify that `index.html`, `robots.txt`, `llms.txt`, and `favicon.svg` are served from the site root.
+- Keep native deployment files in `deploy/`; the static site listens locally on port `8085` and is exposed through Tailscale Serve.

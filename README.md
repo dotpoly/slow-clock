@@ -13,16 +13,9 @@ Open `http://localhost:8080`.
 
 ## Toys Tailscale deployment
 
-The site is entirely static. Deploy the repository folder to the Toys machine and configure that machine's existing static host to serve this folder as its document root. There is no container, bundled server configuration, build process, or runtime dependency.
+Slow Clock follows the native release pattern used by `cartheur.ai`: Nginx serves atomic static releases locally on `127.0.0.1:8085`, and Tailscale Serve exposes that route to authorized Tailnet devices. There is no container or application runtime.
 
-For a simple native check on the Toys machine:
-
-```sh
-cd slow-clock
-python3 -m http.server 8000
-```
-
-Visit `http://<tailscale-hostname-or-ip>:8000` from an authorized Tailnet device. The deployed host should serve `index.html`, `robots.txt`, `llms.txt`, and `favicon.svg` from the site root.
+The host setup and immediate-publish procedure are in [deploy/deployment.md](deploy/deployment.md). After the one-time host setup, a push to `main` is live within 15 minutes; run `sudo systemctl start slow-clock-update.service` on `toys-server` to publish immediately.
 
 ## Repository layout
 
